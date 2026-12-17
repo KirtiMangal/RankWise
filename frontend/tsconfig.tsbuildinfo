@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/api/client.ts","./src/components/uibadges.tsx","./src/pages/adminportal.tsx","./src/pages/loginpage.tsx","./src/pages/officerportal.tsx","./src/pages/recruiterportal.tsx","./src/pages/reviewqueuepanel.tsx","./src/pages/studentportal.tsx"],"version":"5.9.3"}
